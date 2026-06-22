@@ -166,7 +166,7 @@ BEGIN
 				EXECUTE IMMEDIATE dml_detalle
 					USING mes_proceso,anno_proceso,
 					profesional.numrun_prof,nombre_profesional,profesion_nombre,asesorias_qt,honorarios_sum,asig_movilizacion_v,asig_tipo_contrato_v
-					,asig_profesion_v,250000;
+					,asig_profesion_v,:limite_asignacion;
 
 				raise_application_error(
 					-20998,
